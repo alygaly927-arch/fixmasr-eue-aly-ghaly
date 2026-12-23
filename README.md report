@@ -1,0 +1,224 @@
+FIXMASR
+
+A Smart Community Issue-Reporting Application for Egypt
+
+“Report it. Track it. Improve your country.”
+
+Research Paper Report
+
+Prepared by: Aly Hossa
+
+Project team: Yassin, Ali, and Omar
+
+December 2026
+
+
+FixMasr — Report it. Track it. Improve your country.
+
+FIXMASR  |  RESEARCH REPORT
+
+Abstract
+
+FixMasr is a proposed mobile application designed to make reporting local community problems easier, clearer, and more organized. A user can photograph an issue, allow the app to identify its location through GPS, add a short description and category, and submit the report. The app records the date and time, gives the report a reference number, and allows the user to follow its progress. Examples include damaged roads, overflowing garbage, broken streetlights, water leaks, blocked drains, and other public-space problems.
+
+The project was chosen because everyday local problems affect safety, health, mobility, and quality of life. Citizens often notice these problems before officials do, but reporting can be confusing or difficult when the responsible authority is unclear. FixMasr aims to turn that observation into useful, location-based information that can be reviewed and directed to the appropriate authority. It is a proposed solution, not a claim that an app alone can repair Egypt’s infrastructure. Its impact depends on accurate reports, responsive authorities, reliable technology, and cooperation between citizens and public institutions.
+
+1. Introduction
+
+Public-space problems are part of daily life in many communities. A pothole can damage vehicles or cause an accident; accumulated waste can attract pests and create unpleasant conditions; a failed streetlight can make a road less safe at night; and a leaking water pipe can waste a valuable resource and damage nearby property. When these problems remain unreported or are reported without precise details, it may take longer to identify the location, understand the situation, and decide which department should respond.
+
+FixMasr proposes a simple digital reporting channel. Instead of relying only on a verbal description, a user can provide visual evidence and a map location together with the time and relevant details. These structured reports can help create a clearer picture of recurring problems across neighborhoods.
+
+2. Why We Chose FixMasr
+
+We chose FixMasr because it focuses on a practical problem that people can recognize in their own streets and neighborhoods. The project connects technology with public benefit: it is not only an application for convenience, but a proposed way to encourage civic participation and improve communication.
+
+Real-life relevance: road damage, waste accumulation, water leaks, and broken lighting can affect residents every day.
+
+Clear purpose: the app has a straightforward function—capture a problem, identify where it is, and send a structured report.
+
+Citizen participation: residents become active contributors by documenting issues they see in public spaces.
+
+Practical use of technology: GPS, smartphone cameras, maps, cloud storage, and notifications can make reports more complete and easier to follow.
+
+Potential for measurable impact: the project can track submitted reports, response times, repeated issues, and the percentage of reports marked as resolved.
+
+3. The Problems FixMasr Targets in Egypt
+
+FixMasr is intended to support the reporting of local and community-level problems. The following categories illustrate its proposed scope; they are examples rather than a claim that every issue can be solved through the application.
+
+Problem category
+
+Example
+
+Why reporting matters
+
+Roads and sidewalks
+
+Potholes, damaged pavement, unsafe sidewalks
+
+Can help authorities locate hazards and prioritize repairs.
+
+Waste and cleanliness
+
+Overflowing bins, illegal dumping, uncollected rubbish
+
+Can help identify repeated collection or cleanliness problems.
+
+Street lighting
+
+Broken lamps or dark public areas
+
+Can help identify locations where lighting maintenance is needed.
+
+Water and drainage
+
+Leaking pipes, flooding, blocked drains
+
+Can help direct reports to the relevant water or drainage service.
+
+Public facilities
+
+Damaged benches, bus stops, or public equipment
+
+Can help maintenance teams understand what needs attention.
+
+Environmental concerns
+
+Smoke, burning waste, or persistent pollution
+
+Can provide evidence and location details for review by the responsible body.
+
+These issues differ in urgency and in which authority is responsible. A well-designed reporting system should therefore classify each report and route it to the appropriate local or specialist department.
+
+4. How the App Works: Photograph, Locate, and Report
+
+The reporting process is designed to be simple enough for everyday use while collecting the information needed to understand the problem.
+
+Open the app and sign in: The user creates an account or signs in using an available supported method.
+
+Choose the report option: The user selects the option to report a new community issue.
+
+Take a photograph: The user takes a clear picture of the problem. The image provides visual evidence and helps reviewers understand what has happened.
+
+Capture the location: With the user’s permission, the app uses the phone’s GPS to place a pin on a map. The user should be able to check or adjust the pin if GPS accuracy is poor.
+
+Add details: The user chooses a category and writes a short description, such as what is damaged, how serious it appears, and whether it creates an immediate hazard.
+
+Record date and time: The app automatically attaches the submission date and time so the report has a useful record of when it was made.
+
+Review and submit: The user checks the photo, map pin, category, and description before sending the report.
+
+Receive a reference and track progress: The system provides a report number and displays status updates, such as submitted, under review, forwarded, in progress, or resolved.
+
+5. How FixMasr Can Help Citizens and Communities
+
+Faster, clearer reporting: photos and map pins can reduce confusion about what happened and where it happened.
+
+Better communication: a reference number and status history can help citizens understand whether a report has been received or reviewed.
+
+More informed prioritization: reports grouped by location and category can help reveal areas with repeated problems.
+
+Community awareness: residents can contribute information about local conditions rather than assuming someone else has reported them.
+
+Evidence for planning: aggregated, verified reports may help local authorities identify recurring maintenance needs and plan resources more effectively.
+
+Accountability and transparency: status updates and response-time measurements can make the reporting process easier to monitor.
+
+6. How FixMasr Could Address a Wide Range of Egyptian Community Issues
+
+The app is designed as a common entry point for different types of local reports. Its potential strength is not that it performs every repair itself, but that it organizes information and helps connect a reported problem with the people or department responsible for handling it.
+
+For example, a report about a pothole could be categorized as a road-maintenance issue and sent to the relevant local authority. A report about accumulated rubbish could be classified as a cleanliness issue. A water leak could be directed to the relevant water or utility service. A broken streetlight could be categorized for lighting maintenance. In each case, the same reporting process collects a photograph, location, date and time, and description, while the category helps determine the next step.
+
+If enough accurate reports are collected, a dashboard could show clusters of similar issues and highlight areas where problems are repeatedly reported. This could support planning and prioritization. However, FixMasr cannot guarantee that an authority will accept or resolve a report. That requires formal cooperation, clear responsibilities, staff capacity, funding, and a working process for receiving and updating cases.
+
+7. Main Features and Proposed Technology
+
+User accounts: Registration and sign-in to help users manage their submitted reports.
+
+Camera and image upload: Capture and attach photographs as supporting evidence.
+
+GPS and map integration: Record the issue location and display it on a map.
+
+Automatic date and time: Attach a timestamp to each report.
+
+Categories and descriptions: Organize reports by issue type and allow users to explain the situation.
+
+Cloud database: Store report details so they can be accessed by authorized parts of the system.
+
+Smart sorting: Help group reports by category, location, urgency, or repeated reports; human review should remain available.
+
+Status tracking and notifications: Show updates when a report is received, reviewed, forwarded, or resolved.
+
+The project is being developed as a Flutter mobile application. A possible system architecture includes a mobile interface, a secure cloud database for reports, a map service for location display, and an authorized administrative dashboard for reviewing and routing submissions. The exact integrations and service agreements would need to be finalized during implementation.
+
+8. Example of a Report
+
+Report title
+
+Large pothole on a neighborhood street
+
+Category
+
+Roads and sidewalks
+
+Photo
+
+A clear photograph showing the pothole and nearby street context
+
+Location
+
+GPS map pin, checked by the user
+
+Date and time
+
+Automatically recorded at submission
+
+Description
+
+A deep pothole is affecting vehicles and may be dangerous for motorcycles.
+
+Status
+
+Submitted → Under review → Forwarded → In progress → Resolved
+
+9. Responsible Use, Privacy, and Limitations
+
+A reporting app must be reliable and safe to use. FixMasr should request location access only when needed for a report, explain how photographs and personal information are used, and restrict access to report data to authorized users. Photos should avoid unnecessary images of people, private homes, vehicle plates, or other personal information. Users should be able to review a report before submission.
+
+Accuracy: GPS can be inaccurate, so users should be able to correct the map pin.
+
+Duplicate reports: the system should detect similar reports without automatically discarding useful new evidence.
+
+False or unclear reports: moderation and verification are needed before action is taken.
+
+Urgent danger: the app should clearly tell users not to rely on it for emergencies and to contact the appropriate emergency service.
+
+Authority coordination: reports only lead to repairs when the responsible organization receives, reviews, and acts on them.
+
+Digital access: simple language, accessible design, and alternatives for people with limited internet access can make the service more inclusive.
+
+10. Measuring the Project’s Success
+
+The impact of FixMasr should be evaluated using measurable indicators rather than assumptions. Useful indicators include the number of valid reports submitted, the percentage successfully routed to a responsible department, average time to first response, average time to resolution, the percentage of reports resolved, and the number of repeated problems identified. User feedback can also show whether the reporting process is understandable and trustworthy.
+
+11. Conclusion
+
+FixMasr was chosen because it addresses visible, everyday problems through a practical use of mobile technology. By allowing citizens to photograph an issue, attach its location, record the date and time, describe the problem, and track its status, the application aims to make community reporting more organized and transparent. It can cover a broad range of local issues—from damaged roads and overflowing rubbish to broken streetlights and water leaks—through one consistent process.
+
+The app is not a substitute for public services, maintenance teams, or government responsibility. Its value comes from helping citizens provide useful information and helping responsible organizations receive and manage that information. With accurate reports, privacy safeguards, and effective cooperation with the relevant authorities, FixMasr could become a useful tool for improving neighborhoods and encouraging citizens to take part in building a better Egypt.
+
+References
+
+Egyptian Ministry of Local Development and Environment, Rapid Response System. Describes a unified channel for local-service complaints including cleanliness, waste, lighting, roads, and environmental issues. https://rrs-moenv.e-hub.tech/
+
+Egyptian Executive Authority for Drinking Water and Wastewater, Unified Government Complaints System information. Describes online complaint submission, supporting attachments, and follow-up channels. https://capw.gov.eg/complain-capw/
+
+Ahram Online, “Egypt's government complaints system handles 210,000 cases in September” (2026). Background on the national complaints system and its channels. https://english.ahram.org.eg/NewsContent/1/2/578669/Egypt/Society/Egypt%3Bs-government-complaints-system-handles-%2C-cas.aspx
+
+Ain Shams University, “Invites Its Community to Utilize the Unified Government Complaints System Channels.” Background on the official complaints system and its role in receiving, referring, and following up on complaints. https://www.asu.edu.eg/10437/news/
+
+Research note: FixMasr is presented as a proposed student project. Features and outcomes described as potential or proposed should not be read as claims that the app is already connected to government systems or that every submitted problem will be repaired.
+
+FixMasr — Report it. Track it. Improve your country.
